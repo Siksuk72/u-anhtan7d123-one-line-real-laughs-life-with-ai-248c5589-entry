@@ -38,3 +38,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision note: re-read the life-with-AI one-liner and kept the phrasing,
+# since the assistant's helpfulness is funnier when stated plainly.
